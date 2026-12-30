@@ -1,0 +1,28 @@
+
+---
+import versionData from "../../data/version.json";
+---
+
+<footer class="border-t border-white/10 px-6 py-8">
+  <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-5 text-center md:flex-row md:text-left">
+
+    <div class="flex flex-wrap items-center justify-center gap-3">
+      <span class="text-base font-bold tracking-wide text-white">
+        RH4J
+      </span>
+
+      <span class="rounded-md border border-rh4j-electric/20 bg-rh4j-electric/10 px-2 py-1 text-xs font-semibold text-rh4j-electric">
+        v{versionData.version}
+      </span>
+
+      <span class="text-sm text-rh4j-muted">
+        Gestión inteligente del trabajo
+      </span>
+    </div>
+
+    <p class="text-xs text-rh4j-muted">
+      © {new Date().getFullYear()} RH4J. Todos los derechos reservados.
+    </p>
+
+  </div>
+</footer>

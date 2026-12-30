@@ -1,6 +1,11 @@
 ---
 import Header from "../organisms/Header.astro";
 import Hero from "../organisms/Hero.astro";
+import Features from "../organisms/Features.astro";
+import Benefits from "../organisms/Benefits.astro";
+import Footer from "../organisms/Footer.astro";
+import ContactForm from "../organisms/ContactForm.astro";
+
 ---
 
 <Header />
@@ -8,31 +13,80 @@ import Hero from "../organisms/Hero.astro";
 <main>
   <Hero />
 
-  <section id="solucion" class="px-6 py-24 text-center">
-    <h2 class="text-3xl font-bold text-white">
-      Una mejor forma de gestionar el trabajo
-    </h2>
-    <p class="mx-auto mt-5 max-w-2xl text-rh4j-muted">
-      RH4J centraliza la información necesaria para
-      administrar la jornada laboral de tu empresa.
-    </p>
+  <!-- Solución -->
+  <section id="solucion" class="px-6 py-24 md:py-32">
+    <div class="mx-auto grid max-w-7xl items-center gap-14 lg:grid-cols-2">
+
+      <div>
+        <span class="text-xs font-bold uppercase tracking-[0.22em] text-rh4j-electric">
+          Nuestra solución
+        </span>
+
+        <h2 class="mt-5 text-3xl font-bold leading-tight text-white md:text-4xl">
+          La gestión laboral necesita información, organización y control.
+        </h2>
+
+        <p class="mt-6 leading-8 text-rh4j-muted">
+          Administrar la asistencia de los colaboradores no debería
+          depender de información dispersa o procesos difíciles de supervisar.
+        </p>
+
+        <p class="mt-4 leading-8 text-rh4j-muted">
+          RH4J reúne las herramientas necesarias para gestionar
+          la asistencia, las jornadas laborales y las incidencias
+          desde una plataforma centralizada.
+        </p>
+      </div>
+
+      <div class="rounded-3xl border border-white/10 bg-rh4j-surface p-8 md:p-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-rh4j-electric">
+          Diseñado para empresas
+        </span>
+
+        <h3 class="mt-5 text-2xl font-bold text-white">
+          Una operación laboral más organizada.
+        </h3>
+
+        <p class="mt-4 leading-7 text-rh4j-muted">
+          Una solución dirigida a organizaciones que necesitan
+          administrar equipos de trabajo y mantener visibilidad
+          sobre sus registros de asistencia.
+        </p>
+
+        <div class="mt-8 grid grid-cols-2 gap-4">
+          <div class="rounded-xl border border-white/10 bg-white/5 p-5">
+            <p class="text-2xl font-bold text-rh4j-electric">11–250</p>
+            <p class="mt-2 text-xs text-rh4j-muted">
+              Trabajadores objetivo
+            </p>
+          </div>
+
+          <div class="rounded-xl border border-white/10 bg-white/5 p-5">
+            <p class="text-2xl font-bold text-rh4j-electric">Multi</p>
+            <p class="mt-2 text-xs text-rh4j-muted">
+              Centros de trabajo
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
   </section>
 
-  <section id="funcionalidades" class="px-6 py-24 text-center">
-    <h2 class="text-3xl font-bold text-white">
-      Funcionalidades
-    </h2>
-  </section>
+  <Features />
 
-  <section id="beneficios" class="px-6 py-24 text-center">
-    <h2 class="text-3xl font-bold text-white">
-      Beneficios para tu empresa
-    </h2>
-  </section>
+  <Benefits />
 
-  <section id="contacto" class="px-6 py-24 text-center">
-    <h2 class="text-3xl font-bold text-white">
-      Solicita información sobre RH4J
-    </h2>
-  </section>
+  <!-- Contacto -->
+  <section
+  id="contacto"
+  class="relative overflow-hidden border-t border-white/5 px-6 py-24 md:py-32"
+>
+  <div class="pointer-events-none absolute -left-40 bottom-0 h-[450px] w-[450px] rounded-full bg-rh4j-blue/5 blur-[120px]"></div>
+
+  <div class="relative mx-auto max-w-7xl">
+    <ContactForm />
+  </div>
+</section>
 </main>
+<Footer />

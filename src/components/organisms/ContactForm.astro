@@ -1,0 +1,206 @@
+
+---
+import Icon from "../atoms/Icon.astro";
+---
+
+<div class="grid gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
+
+  <!-- Información comercial -->
+  <div>
+    <span class="inline-flex rounded-full border border-rh4j-electric/20 bg-rh4j-electric/10 px-4 py-2 text-xs font-semibold uppercase tracking-wider text-rh4j-electric">
+      Contacto comercial
+    </span>
+
+    <h2 class="mt-6 text-3xl font-bold leading-tight tracking-tight text-white md:text-5xl">
+      Hablemos de cómo mejorar la gestión de tu empresa.
+    </h2>
+
+    <p class="mt-6 max-w-lg text-base leading-8 text-rh4j-muted">
+      Conoce cómo RH4J puede ayudarte a centralizar el control de asistencia,
+      administrar jornadas laborales y organizar la información de tu personal.
+    </p>
+
+    <div class="mt-10 space-y-6">
+
+      <div class="flex items-start gap-4">
+        <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-rh4j-electric/20 bg-rh4j-electric/10 text-rh4j-electric">
+          <Icon name="building-2" size={21} />
+        </div>
+        <div>
+          <h3 class="font-semibold text-white">Para empresas</h3>
+          <p class="mt-1 text-sm leading-6 text-rh4j-muted">
+            Soluciones para organizaciones de 11 a 250 trabajadores.
+          </p>
+        </div>
+      </div>
+
+      <div class="flex items-start gap-4">
+        <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-rh4j-electric/20 bg-rh4j-electric/10 text-rh4j-electric">
+          <Icon name="layers" size={21} />
+        </div>
+        <div>
+          <h3 class="font-semibold text-white">Gestión centralizada</h3>
+          <p class="mt-1 text-sm leading-6 text-rh4j-muted">
+            Asistencia, jornadas e incidencias en una sola plataforma.
+          </p>
+        </div>
+      </div>
+
+      <div class="flex items-start gap-4">
+        <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-rh4j-electric/20 bg-rh4j-electric/10 text-rh4j-electric">
+          <Icon name="wifi-off" size={21} />
+        </div>
+        <div>
+          <h3 class="font-semibold text-white">Operación flexible</h3>
+          <p class="mt-1 text-sm leading-6 text-rh4j-muted">
+            Preparado para escenarios de conectividad limitada.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Formulario -->
+  <div class="rounded-2xl border border-white/10 bg-rh4j-surface/70 p-6 shadow-2xl shadow-black/20 md:p-8">
+
+    <div class="mb-8">
+      <h3 class="text-2xl font-bold text-white">
+        Solicita una demostración
+      </h3>
+      <p class="mt-2 text-sm leading-6 text-rh4j-muted">
+        Cuéntanos un poco sobre tu empresa y sus necesidades.
+      </p>
+    </div>
+
+    <form id="rh4j-contact-form" class="space-y-5">
+
+      <div class="grid gap-5 sm:grid-cols-2">
+
+        <div>
+          <label for="contact-name" class="mb-2 block text-sm font-medium text-white">
+            Nombre completo *
+          </label>
+          <input
+            id="contact-name"
+            name="name"
+            type="text"
+            placeholder="Tu nombre"
+            autocomplete="name"
+            required
+            minlength="3"
+            maxlength="100"
+            class="w-full rounded-lg border border-white/10 bg-rh4j-navy px-4 py-3 text-sm text-white outline-none transition placeholder:text-rh4j-muted/50 focus:border-rh4j-electric focus:ring-2 focus:ring-rh4j-electric/10"
+          />
+        </div>
+
+        <div>
+          <label for="contact-company" class="mb-2 block text-sm font-medium text-white">
+            Empresa *
+          </label>
+          <input
+            id="contact-company"
+            name="company"
+            type="text"
+            placeholder="Nombre de tu empresa"
+            autocomplete="organization"
+            required
+            minlength="2"
+            maxlength="120"
+            class="w-full rounded-lg border border-white/10 bg-rh4j-navy px-4 py-3 text-sm text-white outline-none transition placeholder:text-rh4j-muted/50 focus:border-rh4j-electric focus:ring-2 focus:ring-rh4j-electric/10"
+          />
+        </div>
+
+      </div>
+
+      <div>
+        <label for="contact-email" class="mb-2 block text-sm font-medium text-white">
+          Correo electrónico *
+        </label>
+        <input
+          id="contact-email"
+          name="email"
+          type="email"
+          placeholder="correo@empresa.com"
+          autocomplete="email"
+          required
+          maxlength="150"
+          class="w-full rounded-lg border border-white/10 bg-rh4j-navy px-4 py-3 text-sm text-white outline-none transition placeholder:text-rh4j-muted/50 focus:border-rh4j-electric focus:ring-2 focus:ring-rh4j-electric/10"
+        />
+      </div>
+
+      <div>
+        <label for="contact-employees" class="mb-2 block text-sm font-medium text-white">
+          Número de trabajadores *
+        </label>
+        <select
+          id="contact-employees"
+          name="employees"
+          required
+          class="w-full rounded-lg border border-white/10 bg-rh4j-navy px-4 py-3 text-sm text-white outline-none transition focus:border-rh4j-electric focus:ring-2 focus:ring-rh4j-electric/10"
+        >
+          <option value="" selected disabled>Selecciona un rango</option>
+          <option value="11-25">11 a 25 trabajadores</option>
+          <option value="26-50">26 a 50 trabajadores</option>
+          <option value="51-100">51 a 100 trabajadores</option>
+          <option value="101-250">101 a 250 trabajadores</option>
+          <option value="251+">Más de 250 trabajadores</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="contact-message" class="mb-2 block text-sm font-medium text-white">
+          ¿Qué necesitas mejorar? 
+        </label>
+        <textarea
+          id="contact-message"
+          name="message"
+          rows="4"
+          maxlength="1000"
+          placeholder="Cuéntanos cómo gestionas actualmente la asistencia de tu personal..."
+          class="w-full resize-y rounded-lg border border-white/10 bg-rh4j-navy px-4 py-3 text-sm text-white outline-none transition placeholder:text-rh4j-muted/50 focus:border-rh4j-electric focus:ring-2 focus:ring-rh4j-electric/10"
+        ></textarea>
+      </div>
+
+      <button
+        type="submit"
+        class="flex w-full items-center justify-center gap-3 rounded-lg bg-rh4j-blue px-6 py-4 text-sm font-semibold text-white transition-all hover:bg-rh4j-electric hover:shadow-lg hover:shadow-rh4j-electric/20"
+      >
+        Solicitar demostración
+        <span aria-hidden="true">→</span>
+      </button>
+
+      <p
+        id="contact-status"
+        class="hidden rounded-lg border border-amber-400/20 bg-amber-400/10 p-4 text-sm leading-6 text-amber-200"
+        role="status"
+        aria-live="polite"
+      ></p>
+
+      <p class="text-center text-xs leading-5 text-rh4j-muted">
+        * Campos obligatorios.
+      </p>
+
+    </form>
+  </div>
+</div>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>("#rh4j-contact-form");
+  const status = document.querySelector<HTMLParagraphElement>("#contact-status");
+
+  form?.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return;
+    }
+
+    if (status) {
+      status.textContent =
+        "La interfaz está preparada, pero el servicio de envío todavía no está conectado. Tus datos no fueron enviados ni almacenados.";
+      status.classList.remove("hidden");
+    }
+  });
+</script>

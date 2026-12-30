@@ -1,22 +1,27 @@
+
 ---
 import Logo from "../atoms/Logo.astro";
 import Button from "../atoms/Button.astro";
 import NavigationLink from "../molecules/NavigationLink.astro";
 
 const navigation = [
-    { href: "#solucion", label :"Solución"},
-    {href:"#funcionalidades" , label: "Funcionalidades"},
-    { href:"#beneficios", label:"Beneficios"}
-    
-]
+  { href: "#solucion", label: "Solución" },
+  { href: "#funcionalidades", label: "Funcionalidades" },
+  { href: "#beneficios", label: "Beneficios" },
+];
 ---
 
-<header class="sticky top-0 z-50 border-b border-white/10 bg-rh4j-navy/95 backdrop-blur">
-  <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+<header class="sticky top-0 z-50 border-b border-white/10 bg-rh4j-navy/95 backdrop-blur-xl">
+  <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-5 py-4 lg:px-8">
 
-    <Logo />
+    <a href="#inicio" aria-label="RH4J - Inicio">
+      <Logo />
+    </a>
 
-    <nav class="hidden items-center gap-8 md:flex" aria-label="Navegación principal">
+    <nav
+      class="order-3 flex w-full items-center justify-center gap-6 border-t border-white/5 pt-4 md:order-2 md:w-auto md:border-0 md:pt-0"
+      aria-label="Navegación principal"
+    >
       {navigation.map((item) => (
         <NavigationLink
           href={item.href}
@@ -25,9 +30,12 @@ const navigation = [
       ))}
     </nav>
 
-    <Button href="#contacto" size="sm">
-      Solicitar demostración ↗
-    </Button>
+    <div class="order-2 md:order-3">
+      <Button href="#contacto" size="sm">
+        <span class="hidden sm:inline">Solicitar demostración ↗</span>
+        <span class="sm:hidden">Solicitar demo ↗</span>
+      </Button>
+    </div>
 
   </div>
 </header>

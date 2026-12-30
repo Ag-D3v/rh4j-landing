@@ -1,0 +1,47 @@
+
+---
+import Icon from "../atoms/Icon.astro";
+
+interface Props {
+  number: string;
+  icon: string;
+  title: string;
+  description: string;
+}
+
+const { number, icon, title, description } = Astro.props;
+---
+
+<article class="group relative overflow-hidden rounded-2xl border border-white/10 bg-rh4j-surface/70 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-rh4j-electric/40 hover:shadow-xl hover:shadow-rh4j-electric/5">
+
+  <div class="flex items-center justify-between">
+    <span class="text-xs font-bold tracking-widest text-rh4j-electric">
+      {number}
+    </span>
+
+    <div class="flex h-11 w-11 items-center justify-center rounded-xl border border-rh4j-electric/20 bg-rh4j-electric/10 text-rh4j-electric transition-all duration-300 group-hover:border-rh4j-electric/40 group-hover:bg-rh4j-electric/20">
+      <Icon name={icon} size={22} />
+    </div>
+  </div>
+
+  <div class="mt-7">
+    <span class="text-[10px] font-semibold uppercase tracking-[0.18em] text-rh4j-electric/70">
+      RH4J
+    </span>
+
+    <h3 class="mt-3 text-lg font-semibold text-white">
+      {title}
+    </h3>
+
+    <p class="mt-3 text-sm leading-7 text-rh4j-muted">
+      {description}
+    </p>
+  </div>
+
+  <div class="mt-7 border-t border-white/10 pt-4">
+    <span class="text-[10px] font-semibold uppercase tracking-widest text-rh4j-muted">
+      Módulo de gestión
+    </span>
+  </div>
+
+</article>

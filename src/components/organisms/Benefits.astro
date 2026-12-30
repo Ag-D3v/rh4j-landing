@@ -1,0 +1,122 @@
+
+---
+import SectionTitle from "../atoms/SectionTitle.astro";
+import Icon from "../atoms/Icon.astro";
+
+const benefits = [
+  {
+    number: "01",
+    icon: "chart-no-axes-combined",
+    title: "Visibilidad de la operación",
+    description:
+      "Consulta la información de asistencia y conoce mejor cómo se comportan las jornadas de trabajo de tu personal.",
+    detail: "Información centralizada"
+  },
+  {
+    number: "02",
+    icon: "workflow",
+    title: "Procesos organizados",
+    description:
+      "Administra colaboradores, horarios e incidencias desde una estructura de trabajo más clara y consistente.",
+    detail: "Gestión estructurada"
+  },
+  {
+    number: "03",
+    icon: "building-2",
+    title: "Control de múltiples centros",
+    description:
+      "Mantén una visión integral de diferentes sucursales, instalaciones o centros de trabajo.",
+    detail: "Administración centralizada"
+  },
+  {
+    number: "04",
+    icon: "refresh-cw",
+    title: "Continuidad operativa",
+    description:
+      "Contempla escenarios de conectividad limitada mediante capacidades de operación sin conexión y sincronización.",
+    detail: "Preparado para trabajar offline"
+  }
+];
+---
+
+<section
+  id="beneficios"
+  class="relative overflow-hidden border-y border-white/5 bg-rh4j-surface/30 px-6 py-24 md:py-32"
+>
+  <div
+    class="pointer-events-none absolute -right-40 top-0 h-[500px] w-[500px] rounded-full bg-rh4j-electric/5 blur-[120px]"
+  ></div>
+
+  <div class="relative mx-auto max-w-7xl">
+    <div class="grid items-start gap-14 lg:grid-cols-[0.85fr_1.15fr]">
+
+      <div class="lg:sticky lg:top-32">
+        <span class="mb-5 inline-flex rounded-full border border-rh4j-electric/20 bg-rh4j-electric/10 px-4 py-2 text-xs font-semibold uppercase tracking-wider text-rh4j-electric">
+          Beneficios
+        </span>
+
+        <h2 class="max-w-xl text-3xl font-bold leading-tight tracking-tight text-white md:text-5xl">
+          Más que registrar asistencia.
+          <span class="text-rh4j-electric">
+            Gestiona mejor tu operación.
+          </span>
+        </h2>
+
+        <p class="mt-6 max-w-lg text-base leading-8 text-rh4j-muted">
+          La información laboral necesita estar organizada, disponible y ser
+          útil para tomar mejores decisiones. RH4J integra las herramientas
+          necesarias para conseguirlo.
+        </p>
+
+        <a
+          href="#contacto"
+          class="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-rh4j-electric transition-colors hover:text-white"
+        >
+          Conoce RH4J
+          <span aria-hidden="true">→</span>
+        </a>
+
+        <p class="mt-12 text-xs font-semibold uppercase tracking-[0.2em] text-rh4j-muted">
+          Diseñado para organizaciones que necesitan
+        </p>
+
+        <p class="mt-3 text-lg font-semibold text-white">
+          Orden. Control. Visibilidad.
+        </p>
+      </div>
+
+      <div class="grid gap-4 sm:grid-cols-2">
+        {benefits.map((benefit) => (
+          <article
+            class="group relative overflow-hidden rounded-2xl border border-white/10 bg-rh4j-navy/70 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-rh4j-electric/40 hover:shadow-xl hover:shadow-rh4j-electric/5"
+          >
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold tracking-widest text-rh4j-electric">
+                {benefit.number}
+              </span>
+
+              <div class="flex h-11 w-11 items-center justify-center rounded-xl border border-rh4j-electric/20 bg-rh4j-electric/10 text-rh4j-electric transition-all duration-300 group-hover:border-rh4j-electric/40 group-hover:bg-rh4j-electric/20">
+                <Icon name={benefit.icon} />
+              </div>
+            </div>
+
+            <h3 class="mt-8 text-xl font-semibold text-white">
+              {benefit.title}
+            </h3>
+
+            <p class="mt-4 text-sm leading-7 text-rh4j-muted">
+              {benefit.description}
+            </p>
+
+            <div class="mt-8 border-t border-white/10 pt-4">
+              <span class="text-xs font-medium text-rh4j-electric">
+                {benefit.detail}
+              </span>
+            </div>
+          </article>
+        ))}
+      </div>
+
+    </div>
+  </div>
+</section>
