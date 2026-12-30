@@ -5,7 +5,8 @@ services:
     working_dir: /app
     volumes:
       - .:/app
-      - ~/.ssh:/root/.ssh:ro
+      - ~/.ssh:/root/.ssh
+    entrypoint: ["sh", "-c", "chown -R root:root /root/.ssh && chmod 700 /root/.ssh && chmod 600 /root/.ssh/* && exec npm run dev -- --host 0.0.0.0"]
     ports:
       - "4321:4321"
     stdin_open: true
