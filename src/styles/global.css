@@ -1,1 +1,18 @@
 @import "tailwindcss";
+
+@theme {
+  --color-rh4j-navy: #061326;
+  --color-rh4j-surface: #0D203A;
+  --color-rh4j-blue: #087ED1;
+  --color-rh4j-electric: #20B9D2;
+  --color-rh4j-muted: #A9B8CA;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+}

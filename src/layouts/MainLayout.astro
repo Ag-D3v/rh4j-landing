@@ -1,0 +1,28 @@
+---
+import "../styles/global.css";
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = "RH4J | Gestión inteligente del trabajo",
+  description = "Control de asistencia, jornadas laborales y recursos humanos."
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#061326" />
+    <title>{title}</title>
+  </head>
+
+  <body class="min-h-screen bg-rh4j-navy">
+    <slot />
+  </body>
+</html>

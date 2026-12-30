@@ -1,0 +1,33 @@
+---
+import Logo from "../atoms/Logo.astro";
+import Button from "../atoms/Button.astro";
+import NavigationLink from "../molecules/NavigationLink.astro";
+
+const navigation = [
+    { href: "#solucion", label :"Solución"},
+    {href:"#funcionalidades" , label: "Funcionalidades"},
+    { href:"#beneficios", label:"Beneficios"}
+    
+]
+---
+
+<header class="sticky top-0 z-50 border-b border-white/10 bg-rh4j-navy/95 backdrop-blur">
+  <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+
+    <Logo />
+
+    <nav class="hidden items-center gap-8 md:flex" aria-label="Navegación principal">
+      {navigation.map((item) => (
+        <NavigationLink
+          href={item.href}
+          label={item.label}
+        />
+      ))}
+    </nav>
+
+    <Button href="#contacto" size="sm">
+      Solicitar demostración ↗
+    </Button>
+
+  </div>
+</header>

@@ -1,0 +1,31 @@
+---
+interface Props {
+  showName?: boolean;
+  width?: number;
+}
+
+const {
+  showName = true,
+  width = 42
+} = Astro.props;
+---
+
+<a
+  href="/"
+  class="inline-flex items-center gap-3"
+  aria-label="RH4J - Inicio"
+>
+  <img
+    src="/images/rh4j-logo.webp"
+    alt="RH4J"
+    width={width}
+    height={width}
+    class="rounded-md object-contain"
+  />
+
+  {showName && (
+    <span class="text-xl font-bold tracking-wider text-white">
+      RH4J
+    </span>
+  )}
+</a>
