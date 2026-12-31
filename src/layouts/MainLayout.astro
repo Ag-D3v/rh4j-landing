@@ -1,3 +1,4 @@
+
 ---
 import "../styles/global.css";
 
@@ -8,7 +9,7 @@ interface Props {
 
 const {
   title = "RH4J | Gestión inteligente del trabajo",
-  description = "Control de asistencia, jornadas laborales y recursos humanos."
+  description = "Control de asistencia, jornadas laborales y recursos humanos. RH4J centraliza la gestión laboral de tu empresa."
 } = Astro.props;
 ---
 
@@ -17,9 +18,31 @@ const {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content={description} />
-    <meta name="theme-color" content="#061326" />
+
+    <!-- SEO -->
     <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#061326" />
+
+    <!-- Identidad del sitio -->
+    <link
+      rel="icon"
+      type="image/webp"
+      href="/images/rh4j-logo.webp"
+    />
+
+    <!-- Open Graph: WhatsApp, LinkedIn y Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_MX" />
+    <meta property="og:site_name" content="RH4J" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
   </head>
 
   <body class="min-h-screen bg-rh4j-navy">
