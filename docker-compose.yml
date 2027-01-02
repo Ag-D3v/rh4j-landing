@@ -8,6 +8,6 @@ services:
       - ~/.ssh:/root/.ssh
     entrypoint: ["sh", "-c", "eval $(ssh-agent -s) > /dev/null && ssh-add ~/.ssh/id_ed25519 2>/dev/null; exec npm run dev -- --host 0.0.0.0"]
     ports:
-      - "4321:4321"
+      - "80:4321"
     stdin_open: true
     tty: true
